@@ -1,7 +1,7 @@
 import React from "react";
 import ArticleItem from "./ArticleItem";
 
-export default function ArticleList({ articles, search }) {
+const ArticleList = ({ articles, search }) => {
   return (
     <div>
       <p>
@@ -13,4 +13,6 @@ export default function ArticleList({ articles, search }) {
       ))}
     </div>
   );
-}
+};
+
+export default ArticleList;

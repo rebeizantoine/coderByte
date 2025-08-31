@@ -3,7 +3,7 @@ import articles from "../articles.json";
 import SearchBar from "../Components/SearchBar";
 import ArticleList from "../Components/ArticleList";
 
-export default function Home() {
+const Home = () => {
   const [search, setSearch] = useState("");
 
   const filteredArticles = articles.filter(
@@ -18,4 +18,6 @@ export default function Home() {
       <ArticleList articles={filteredArticles} search={search} />
     </div>
   );
-}
+};
+
+export default Home;
